@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copias ia-server</title>
+<meta name="description" content="Herramienta personal que guarda las copias de seguridad de un servidor doméstico en Google Drive.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+<h1>Copias ia-server</h1>
+<p>Copias ia-server es una herramienta personal. Un servidor doméstico la usa, a través del programa <a href="https://rclone.org">rclone</a>, para guardar sus copias de seguridad en el Google Drive de su dueño.</p>
+<p>No es un servicio público: no tiene otros usuarios, no se vende y no muestra publicidad.</p>
+<h2>Qué hace</h2>
+<ul>
+<li>Cada noche sube al Drive del dueño las copias de seguridad nuevas del servidor.</li>
+<li>Revisa qué copias ya subió, para no repetirlas.</li>
+<li>Borra del Drive las copias que ella misma subió hace más de 30 días.</li>
+</ul>
+<p>Solo pide el permiso <code>drive.file</code>: puede ver y modificar únicamente los archivos que ella misma creó. El resto del Drive no lo ve.</p>
+<p><a href="privacidad.html">Política de privacidad</a></p>
+<p class="pie">Última actualización: 27 de noviembre de 2026.</p>
+</main>
+</body>
+</html>
